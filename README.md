@@ -78,22 +78,6 @@ I enjoy understanding what happens under the hood: memory, processes, algorithms
 
 *42 cursus progress — updated manually.*
 
----
-
-### `05 // GUESTBOOK`
-
-<div align="center">
-
-**You found the terminal. Leave a message in the guestbook.**
-
-<a href="https://github.com/XENOS33/XENOS33/issues/new?title=Guestbook&body= leave%20a%20message%20here">
-  <img src="https://img.shields.io/badge/SIGN_THE_GUESTBOOK-OPEN_ISSUE-a3e635?style=for-the-badge&logo=github&logoColor=111827" alt="Sign the guestbook" />
-</a>
-
-</div>
-
----
-
 <div align="center">
 
 <img src="images/marquee.svg" width="100%" alt="Welcome to XENOS33 — 42 Angoulême — C, Python, Linux and Unix" />
