@@ -49,10 +49,8 @@
 <a href="https://github.com/XENOS33?tab=repositories"><img src="images/repo.gif"></a> 
 </div>
 
-<!-- Projects + Skills side by side -->
-<table width="100%" align="center">
-<tr>
-<td valign="top" width="50%">
+<!-- Projects + Skills -->
+<div align="center">
 
 | Repository | Status |
 |:--|:--:|
@@ -62,19 +60,11 @@
 | [push_swap](https://github.com/XENOS33/push_swap) | 🟢 `COMPLETED` |
 | [Python Modules](https://github.com/XENOS33) | 🔵 `IN PROGRESS` |
 
-</td>
-<td valign="top" width="50%">
+<h3>My skills</h3>
 
-| Category | Skills |
-|:--|:--|
-| **Languages** | <img src="https://skillicons.dev/icons?i=c,py,bash" alt="C, Python, Bash" /> |
-| **Environment** | <img src="https://skillicons.dev/icons?i=linux,arch,vim" alt="Linux, Arch, Vim" /> |
-| **Tools** | <img src="https://skillicons.dev/icons?i=git,github" alt="Git, GitHub" /> |
+<img src="https://skillicons.dev/icons?i=c,py,bash,linux,arch,vim,git,github&perline=8" alt="My skills" />
 
-</td>
-</tr>
-</table>
-
+</div>
 
 <!-- Footer -->
 
