@@ -20,7 +20,7 @@
 
 <p>
 
-<img alt="Globe" height="80" src="images/coding.gif">
+<img alt="Coding" height="80" src="images/coding.gif" style="transparent;">
 </a>
 </p>
 
