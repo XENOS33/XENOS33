@@ -60,9 +60,13 @@
 | [push_swap](https://github.com/XENOS33/push_swap) | 🟢 `COMPLETED` |
 | [Python Modules](https://github.com/XENOS33) | 🔵 `IN PROGRESS` |
 
-<h3>My skills</h3>
+<p align="center">
+  <img src="images/myskills.gif" height="60" alt="My skills" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=c,py,bash,linux,arch,vim,git,github&perline=8" alt="My skills" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,py,bash,linux,arch,vim,git,github&perline=8" alt="My skills" />
+</p>
 
 </div>
 
