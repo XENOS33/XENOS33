@@ -54,8 +54,8 @@
 |:--|:--:|
 | [Libft](https://github.com/XENOS33/Libft) | 🟢 `COMPLETED` |
 | [ft_printf](https://github.com/XENOS33/ft_printf) | 🟢 `COMPLETED` |
-| [get_next_line](https://github.com/XENOS33/get_next_line) | 🟡 `IN REVIEW` |
-| [push_swap](https://github.com/XENOS33/push_swap) | 🔵 `IN PROGRESS` |
+| [get_next_line](https://github.com/XENOS33/get_next_line) | 🟢 `COMPLETED` |
+| [push_swap](https://github.com/XENOS33/push_swap) | 🟢 `COMPLETED` |
 | [Python Modules](https://github.com/XENOS33) | 🔵 `IN PROGRESS` |
 
 
