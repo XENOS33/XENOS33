@@ -1,29 +1,115 @@
 <div align="center">
-  <img src="images/welcome.svg" width="100%" alt="Welcome to clbranas's page" />
-  <br /><br />
-  <img src="images/note.svg" height="50" alt="My name is clbranas and I like C and low-level stuff" />
+
+<img src="images/welcome.svg" width="100%" alt="Welcome to XENOS33" />
+
+<img src="images/note.svg" width="min(100%, 760px)" alt="XENOS33 — C, Linux and low-level programming" />
+
+<br />
+
+**`[ SYSTEM STATUS: ONLINE ]`** · **`[ LOCATION: 42 ANGOULEME ]`**
+
+<br />
+
+<a href="https://github.com/XENOS33?tab=repositories">
+  <img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-172033?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" />
+</a>
+&nbsp;
+<a href="https://wakatime.com/@55e4cc33-a883-4ab8-bae7-493789bc4868">
+  <img src="https://img.shields.io/badge/CODING_TIME-WAKATIME-172033?style=for-the-badge&logo=wakatime&logoColor=white" alt="Coding time on WakaTime" />
+</a>
+
 </div>
 
-<table width="100%" align="center">
+---
+
+<table>
 <tr>
-<td align="center">
-  <a href="https://github.com/XENOS33?tab=repositories"><strong>Visit my repositories</strong><br /><br />
-  <img src="images/globe.svg" height="90" alt="Spinning globe" /></a>
+<td width="58%" valign="top">
+
+### `01 // ABOUT`
+
+```text
+USER       : XENOS33
+STATUS     : STUDENT @ 42
+FOCUS      : C / UNIX / LOW-LEVEL
+ENVIRONMENT: LINUX
+EDITOR     : VIM
+```
+
+I'm a student at **42 Angoulême**, currently learning software development through hands-on projects.
+
+I enjoy understanding what happens under the hood: memory, processes, algorithms, system calls and the way software interacts with the machine.
+
 </td>
-<td align="center">
-  <a href="https://wakatime.com/@55e4cc33-a883-4ab8-bae7-493789bc4868"><strong>Watch my coding time</strong><br /><br />
-  <img src="images/terminal.svg" height="100" alt="Blinking terminal" /></a>
+<td width="42%" align="center" valign="middle">
+
+### `02 // ACCESS`
+
+<a href="https://github.com/XENOS33?tab=repositories">
+  <img src="images/globe.gif" width="128" alt="Animated spinning globe" />
+  <br />**OPEN REPOSITORIES**
+</a>
+
+<br /><br />
+
+<a href="https://wakatime.com/@55e4cc33-a883-4ab8-bae7-493789bc4868">
+  <img src="images/terminal.svg" width="220" alt="Retro terminal" />
+  <br />**CODING ACTIVITY**
+</a>
+
 </td>
 </tr>
 </table>
 
+---
+
+### `03 // CURRENT TOOLKIT`
+
 <div align="center">
-  <h3>📖 <a href="https://github.com/XENOS33/XENOS33/issues/new?title=Guestbook">Sign my guestbook!</a> 📖</h3>
-  <br />
-  <img src="images/marquee.svg" width="100%" alt="42 roadmap: Libft done, ft_printf done, get_next_line in review, push_swap in progress" />
-  <br /><br />
-  <img src="https://komarev.com/ghpvc/?username=XENOS33&style=for-the-badge&color=000000&label=YOU+ARE+VISITOR" alt="Visitor counter" />
-  <br /><br />
-  <img src="https://img.shields.io/badge/Made%20with-Vim-019733?style=flat-square&logo=vim&logoColor=white" alt="Made with Vim" />
-  <img src="https://img.shields.io/badge/Best%20viewed%20on-Linux-000080?style=flat-square&logo=linux&logoColor=white" alt="Best viewed on Linux" />
+
+<img src="https://skillicons.dev/icons?i=c,python,linux,bash,git,github,vim,docker&theme=dark" alt="C, Python, Linux, Bash, Git, GitHub, Vim and Docker" />
+
+</div>
+
+---
+
+### `04 // 42 PROGRESS LOG`
+
+| Project | Status |
+|:--|:--|
+| Libft | `COMPLETED` |
+| ft_printf | `COMPLETED` |
+| get_next_line | `IN REVIEW` |
+| push_swap | `IN PROGRESS` |
+
+*42 cursus progress — updated manually.*
+
+---
+
+### `05 // GUESTBOOK`
+
+<div align="center">
+
+**You found the terminal. Leave a message in the guestbook.**
+
+<a href="https://github.com/XENOS33/XENOS33/issues/new?title=Guestbook&body= leave%20a%20message%20here">
+  <img src="https://img.shields.io/badge/SIGN_THE_GUESTBOOK-OPEN_ISSUE-a3e635?style=for-the-badge&logo=github&logoColor=111827" alt="Sign the guestbook" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="images/marquee.svg" width="100%" alt="Welcome to XENOS33 — 42 Angoulême — C, Python, Linux and Unix" />
+
+<br /><br />
+
+<img src="https://komarev.com/ghpvc/?username=XENOS33&style=for-the-badge&color=172033&label=VISITORS" alt="Profile visitor counter" />
+
+<br /><br />
+
+<sub>BEST VIEWED ON LINUX · BUILT WITH CURIOSITY · EST. 2026</sub>
+
 </div>
