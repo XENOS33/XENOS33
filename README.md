@@ -89,4 +89,9 @@
 <img src="images/glitter.gif" alt="Microsoft Internet Explorer" />
 <span>&nbsp;&nbsp;&nbsp;&nbsp;</span>  
 <img src="images/free_gif.gif" alt="Microsoft Internet Explorer" />
+
+<p align="center">
+  <img src="https://view-counter.tobyhagan.com/?user=XENOS33&base=000000&accent=000000&text=00ff00" alt="Profile views" />
+</p>
+
 </div>
