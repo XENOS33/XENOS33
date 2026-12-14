@@ -72,8 +72,9 @@ Algorithms       ▰▰▰▱▱▱▱▱▱▱  30%
 |:--|:--|:-:|
 | **Libft** | Recode the libc from scratch | ![](https://img.shields.io/badge/-COMPLETED-22c55e?style=flat-square&labelColor=0f0c29) |
 | **ft_printf** | Recode printf from scratch | ![](https://img.shields.io/badge/-COMPLETED-22c55e?style=flat-square&labelColor=0f0c29) |
-| **get_next_line** | Read files line by line | ![](https://img.shields.io/badge/-IN%20REVIEW-f59e0b?style=flat-square&labelColor=0f0c29) |
-| **push_swap** | Sort a stack using optimized algorithms | ![](https://img.shields.io/badge/-IN%20PROGRESS-ec4899?style=flat-square&labelColor=0f0c29) |
+| **get_next_line** | Read files line by line | ![](https://img.shields.io/badge/-COMPLETED-22c55e?style=flat-square&labelColor=0f0c29) |
+| **push_swap** | Sort a stack using optimized algorithms | ![](https://img.shields.io/badge/-COMPLETED-22c55e?style=flat-square&labelColor=0f0c29) |
+| **A-Maze-Ing** | Solve a maze using optimized algorithms | ![](https://img.shields.io/badge/-IN%20PROGRESS-ec4899?style=flat-square&labelColor=0f0c29) |
 
 </div>
 
