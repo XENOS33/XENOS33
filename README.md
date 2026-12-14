@@ -52,8 +52,8 @@
 <!-- Projects -->
 <div align="center">
 
-<img src="images/left.gif" height="240" align="left" alt="" />
-<img src="images/right.gif" height="240" align="right" alt="" />
+<img src="images/left.gif" width="200" align="left" alt="" />
+<img src="images/right.gif" width="200" align="right" alt="" />
 
 | Repository | Status |
 |:--|:--:|
