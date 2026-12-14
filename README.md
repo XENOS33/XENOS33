@@ -1,26 +1,55 @@
 <div align="center">
-
-<img src="images/welcome.svg" width="100%" alt="Welcome to XENOS33" />
-
-<img src="images/note.gif" width="min(100%, 760px)" alt="XENOS33 — C, Linux and low-level programming" />
-
-<a href="https://github.com/XENOS33?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-172033?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" />
-</a>
-&nbsp;
-<a href="https://wakatime.com/@55e4cc33-a883-4ab8-bae7-493789bc4868">
-  <img src="https://img.shields.io/badge/CODING_TIME-WAKATIME-172033?style=for-the-badge&logo=wakatime&logoColor=white" alt="Coding time on WakaTime" />
-</a>
+  <img src="images/welcome.svg" width="100%" alt="Welcome to XENOS33" />
+  <br />
+  <br />
+  <img src="images/note.gif" width="min(100%, 760px)" alt="XENOS33 — C, Linux and low-level programming" />
+  <br />
+  <br />
 
 </div>
 
----
+<!-- Social -->
+<table width="100%" align="center">
+<tr>
+<td align="center">
+<a href="https://wakatime.com/@55e4cc33-a883-4ab8-bae7-493789bc4868">
+<strong>Visit my wakatime </strong>
+<br />
+<br />
+<br />
+
+<p>
+
+<img alt="Globe" height="80" src="images/globe.gif">
+</a>
+</p>
+
+</td>
+
+
+<td align="center">
+<a href="https://www.youtube.com/watch?v=jccSC07MdBU">
+<strong>Listen to cool music</strong>
+<br />
+<br />
+
+
+<p>
+<img height="100" alt="Music" src="images/music.gif"> 
+</a>
+</p>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+<a href="https://github.com/BrunnerLivio/brunnerlivio/issues/62#issuecomment-new"><img src="images/guestbook.svg"></a> 
+</div>
 
 <table>
 <tr>
 <td width="58%" valign="top">
-
-### `01 // ABOUT`
 
 ```text
 USER       : XENOS33
@@ -36,8 +65,6 @@ I enjoy understanding what happens under the hood: memory, processes, algorithms
 
 </td>
 <td width="42%" align="center" valign="middle">
-
-### `02 // ACCESS`
 
 <a href="https://github.com/XENOS33?tab=repositories">
   <img src="images/globe.gif" width="128" alt="Animated spinning globe" />
@@ -55,19 +82,11 @@ I enjoy understanding what happens under the hood: memory, processes, algorithms
 </tr>
 </table>
 
----
-
-### `03 // CURRENT TOOLKIT`
-
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=c,python,linux,bash,git,github,vim,docker&theme=dark" alt="C, Python, Linux, Bash, Git, GitHub, Vim and Docker" />
 
 </div>
-
----
-
-### `04 // 42 PROGRESS LOG`
 
 | Project | Status |
 |:--|:--|
