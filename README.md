@@ -54,11 +54,11 @@
 
 | Repository | Status |
 |:--|:--:|
-| [Libft](https://github.com/XENOS33/Libft) | 🟢 `COMPLETED` |
-| [ft_printf](https://github.com/XENOS33/ft_printf) | 🟢 `COMPLETED` |
-| [get_next_line](https://github.com/XENOS33/get_next_line) | 🟢 `COMPLETED` |
-| [push_swap](https://github.com/XENOS33/push_swap) | 🟢 `COMPLETED` |
-| [Python Modules](https://github.com/XENOS33) | 🔵 `IN PROGRESS` |
+| [Libft](https://github.com/XENOS33/Libft) | <img src="images/yes.gif" width="32" height="32" alt="Completed" /> |
+| [ft_printf](https://github.com/XENOS33/ft_printf) | <img src="images/yes.gif" width="32" height="32" alt="Completed" /> |
+| [get_next_line](https://github.com/XENOS33/get_next_line) | <img src="images/yes.gif" width="32" height="32" alt="Completed" /> |
+| [push_swap](https://github.com/XENOS33/push_swap) | <img src="images/yes.gif" width="32" height="32" alt="Completed" /> |
+| [Python Modules](https://github.com/XENOS33) | <img src="images/no.gif" width="32" height="32" alt="In progress" /> |
 
 <p align="center">
   <img src="images/myskills.gif" height="60" alt="My skills" />
