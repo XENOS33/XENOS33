@@ -2,13 +2,7 @@
 
 <img src="images/welcome.svg" width="100%" alt="Welcome to XENOS33" />
 
-<img src="images/note.svg" width="min(100%, 760px)" alt="XENOS33 — C, Linux and low-level programming" />
-
-<br />
-
-**`[ SYSTEM STATUS: ONLINE ]`** · **`[ LOCATION: 42 ANGOULEME ]`**
-
-<br />
+<img src="images/note.gif" width="min(100%, 760px)" alt="XENOS33 — C, Linux and low-level programming" />
 
 <a href="https://github.com/XENOS33?tab=repositories">
   <img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-172033?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" />
@@ -107,9 +101,3 @@ I enjoy understanding what happens under the hood: memory, processes, algorithms
 <br /><br />
 
 <img src="https://komarev.com/ghpvc/?username=XENOS33&style=for-the-badge&color=172033&label=VISITORS" alt="Profile visitor counter" />
-
-<br /><br />
-
-<sub>BEST VIEWED ON LINUX · BUILT WITH CURIOSITY · EST. 2026</sub>
-
-</div>
