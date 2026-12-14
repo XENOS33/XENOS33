@@ -49,6 +49,10 @@
 <a href="https://github.com/XENOS33?tab=repositories"><img src="images/repo.gif"></a> 
 </div>
 
+<!-- Projects + Skills side by side -->
+<table width="100%" align="center">
+<tr>
+<td valign="top" width="50%">
 
 | Repository | Status |
 |:--|:--:|
@@ -57,6 +61,19 @@
 | [get_next_line](https://github.com/XENOS33/get_next_line) | 🟢 `COMPLETED` |
 | [push_swap](https://github.com/XENOS33/push_swap) | 🟢 `COMPLETED` |
 | [Python Modules](https://github.com/XENOS33) | 🔵 `IN PROGRESS` |
+
+</td>
+<td valign="top" width="50%">
+
+| Category | Skills |
+|:--|:--|
+| **Languages** | <img src="https://skillicons.dev/icons?i=c,py,bash" alt="C, Python, Bash" /> |
+| **Environment** | <img src="https://skillicons.dev/icons?i=linux,arch,vim" alt="Linux, Arch, Vim" /> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github" alt="Git, GitHub" /> |
+
+</td>
+</tr>
+</table>
 
 
 <!-- Footer -->
@@ -78,5 +95,4 @@
 <img src="images/glitter.gif" alt="Microsoft Internet Explorer" />
 <span>&nbsp;&nbsp;&nbsp;&nbsp;</span>  
 <img src="images/free_gif.gif" alt="Microsoft Internet Explorer" />
-
 </div>
