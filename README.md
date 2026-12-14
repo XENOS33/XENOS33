@@ -91,10 +91,10 @@
 <img src="images/free_gif.gif" alt="Microsoft Internet Explorer" />
 
 <p align="center">
-  <img height="20" src="https://view-counter.tobyhagan.com/?user=XENOS33&base=000000&accent=000000&text=ffffff" alt="Profile views" />
+  <img height="20" src="https://komarev.com/ghpvc/?username=XENOS33&label=Views&color=000000&style=flat" alt="Profile views" />
   &nbsp;&nbsp;
   <a href="https://wakatime.com/@55e4cc33-a883-4ab8-bae7-493789bc4868">
-    <img height="20" src="https://img.shields.io/wakatime/user/55e4cc33-a883-4ab8-bae7-493789bc4868?label=WakaTime&labelColor=000000&color=000000&style=plastic" alt="WakaTime" />
+    <img height="20" src="https://img.shields.io/wakatime/user/55e4cc33-a883-4ab8-bae7-493789bc4868?label=WakaTime&labelColor=555555&color=000000&style=flat" alt="WakaTime" />
   </a>
 </p>
 
