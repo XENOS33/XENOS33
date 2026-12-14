@@ -49,8 +49,11 @@
 <a href="https://github.com/XENOS33?tab=repositories"><img src="images/repo.gif"></a> 
 </div>
 
-<!-- Projects + Skills -->
+<!-- Projects -->
 <div align="center">
+
+<img src="images/left.gif" height="120" align="left" alt="" />
+<img src="images/right.gif" height="120" align="right" alt="" />
 
 | Repository | Status |
 |:--|:--:|
@@ -59,6 +62,8 @@
 | [get_next_line](https://github.com/XENOS33/get_next_line) | <img src="images/yes.gif" width="32" height="32" alt="Completed" /> |
 | [push_swap](https://github.com/XENOS33/push_swap) | <img src="images/yes.gif" width="32" height="32" alt="Completed" /> |
 | [Python Modules](https://github.com/XENOS33) | <img src="images/no.gif" width="32" height="32" alt="In progress" /> |
+
+<br clear="all" />
 
 <p align="center">
   <img src="images/myskills.gif" height="60" alt="My skills" />
